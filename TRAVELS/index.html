@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Booking Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Header */
+header{
+    background:black;
+    color:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+/* Hero Section */
+.hero{
+    height:80vh;
+    background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200')
+    center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.5);
+    padding:30px;
+    border-radius:10px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:blueviolet;
+    color:black;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+/* Destinations */
+.section{
+    padding:50px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:30px;
+    color:#d55e14;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgb(229, 216, 234);
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 20px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 15px;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));   
+     gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.card{
+    background: #e8dff0;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    height: 350px;
+    width:100%;
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+/* Booking Form */
+.booking{
+    background:white;
+    padding:50px;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input, select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    background:#0077b6;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#023e8a;
+}
+
+/* Footer */
+footer{
+    background:#023e8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+@media (max-width: 768px){
+
+    header{
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .hero h1{
+        font-size: 35px;
+    }
+
+    .container{
+        grid-template-columns: 1fr;
+    }
+
+    .section{
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TravelGo</div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Explore The World</h1>
+        <p>Book Your Dream Vacation Today</p>
+        <a href="#booking" class="btn">Book Now</a>
+    </div>
+</section>
+
+<!-- Destinations -->
+<section class="section" id="destinations">
+    <h2>Popular Destinations</h2>
+
+    <div class="cards">
+      <div class="container">
+
+    <div class="card">
+        <img src="images/thorrur.jpg" alt="Thorrur">
+        <h2>THORRUR</h2>
+        <p>Beautiful nature.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/charminar.jpg" alt="">
+        <h2>HYDERABAD</h2>
+        <p>Historical monument.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/warangal.jpg" alt="">
+        <h2>WARANGAL</h2>
+        <p>Historical city of Telangana.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/tirupati.jpg" alt="">
+        <h2>TIRUPATI</h2>
+        <p>Lord Sri Venkateswara.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/arunachalam.jpg" alt="">
+        <h2>ARUNACHALAM</h2>
+        <p> Annamalaiyar Temple.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/munnar.jpg" alt="">
+        <h2>MUNNAR</h2>
+        <p>Beautiful hill station.</p>
+    </div>
+    <div class="card">
+        <img src="images/golden temple.jpg" alt="">
+        <h2>GOLDEN TEMPLE</h2>
+        <p>Gurdwara .</p>
+    </div>
+    <div class="card">
+        <img src="images/dwaraka temple.jpg" alt="">
+        <h2>DWARAKA TEMPLE</h2>
+        <p>Jagat Mandir .</p>
+    </div>
+
+</div>
+    </div>
+</section>
+
+<!-- Booking Form -->
+<section class="booking" id="booking">
+    <h2 style="text-align:center;color:#023e8a;">
+        Travel Booking Form
+    </h2>
+
+    <form id="bookingForm">
+
+        <input type="text" id="name"
+               placeholder="Enter Your Name" required>
+
+        <input type="email" id="email"
+               placeholder="Enter Email" required>
+
+        <input type="tel" id="phone"
+               placeholder="Phone Number" required>
+
+        <select id="destination" required>
+            <option value="">Select Destination</option>
+            <option>thorrur</option>
+            <option>hyderabad</option>
+            <option>warangal</option>
+            <option>tirupati</option>
+            <option>arunachalam</option>
+            <option>munnar</option>
+            <option>goa</option>
+        </select>
+
+        <input type="date" id="date" required>
+
+        <input type="number" id="travelers"
+               placeholder="Number of Travelers" required>
+
+        <button type="submit">Submit Booking</button>
+
+    </form>
+</section>
+
+<!-- Contact -->
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: travelgo@gmail.com</p>
+    <p>Phone: +91 9392399762</p>
+</section>
+
+<footer>
+    <p>© 2026 TravelGo. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("bookingForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    let name =
+    document.getElementById("name").value;
+
+    alert(
+    "Thank You " + name +
+    "! Your booking request has been submitted."
+    );
+
+    this.reset();
+});
+window.onload = function() {
+    document.activeElement.blur();
+};
+</script>
+
+</body>
+</html>
